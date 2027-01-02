@@ -1,11 +1,16 @@
-# FixOrly — static site v1
+# FixOrly
 
-English appliance & home troubleshooting site for AdSense (see ../english-adsense-site-plan.md).
+English appliance and home troubleshooting guides for homeowners and renters:
+what to check first, in a safe order, and when to call a professional.
 
-- Pure static HTML/CSS + minimal JS. Deploy folder contents to Cloudflare Pages.
-- Canonical domain assumed: https://fixorly.com (not yet purchased as of 2026-12-27).
-- 6 launch guides in /guides/, 7 category pages, About/Contact/Privacy/Terms.
-- AdSense code locations are marked with HTML comments; no ads before approval.
-- Before launch: buy domain (owner confirms payment), set up hello@fixorly.com mailbox,
-  deploy to Cloudflare Pages, verify in Google Search Console, submit sitemap,
-  publish remaining launch articles (plan: 20 before AdSense application).
+- Live site: https://fixorly.com (custom domain bound to GitHub Pages, HTTPS enforced)
+- Pure static HTML/CSS with minimal JS; no build step.
+- 29 guides in `/guides/`, 7 category pages, plus About, Contact, Privacy Policy,
+  Terms, FAQ index, and a changelog.
+- Google Search Console: domain property verified, sitemap submitted
+  (https://fixorly.com/sitemap.xml).
+- Google AdSense: application submitted, site under review. The AdSense script
+  is present in page heads; no ad units are placed yet.
+- `hello@fixorly.com` mailbox/forwarding still to be set up.
+- Article template lives in `/templates/` and is excluded from deployment
+  (blocked in robots.txt and marked noindex).
